@@ -1,0 +1,12 @@
+## Offering access to free [AI Chatbot List](https://liaiseplatform.com/category/chatbots/)
+
+1. [Gemini](https://liaiseplatform.com/chatbots/google-gemini/)
+2. [Jan AI](https://liaiseplatform.com/chatbots/jan-ai/)
+3. [Lindy](https://liaiseplatform.com/chatbots/lindy/)
+4. [Hugging Chat](https://liaiseplatform.com/chatbots/huggingchat/)
+5. [Microsoft Bing](https://liaiseplatform.com/chatbots/microsoft-bing/)
+6. [Poe](https://liaiseplatform.com/chatbots/poe/)
+7. [ChatGPT](https://liaiseplatform.com/chatbots/chatgpt/)
+8. [Botsailor](https://liaiseplatform.com/chatbots/botsailor/)
+9. [Perplexity](https://liaiseplatform.com/chatbots/perplexity/)
+10. [MoeMate](https://liaiseplatform.com/chatbots/moemate-characters-ai/)
